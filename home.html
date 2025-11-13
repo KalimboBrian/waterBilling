@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+            <meta charset="UTF-8">
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="home.css">
+        <title>Home</title>
+    </head>
+
+    <body>
+    <div class="side-menu">
+            <div class="brand-name">
+                <h1>Maji Ya Umma</h1>
+            </div>
+            <ul>
+                <li><img src="homePNG.png" alt="">&nbsp; Home</li>
+                <li><img src="paymentPNG.png" alt="">&nbsp; Payment</li>
+                <li><img src="settingsPNG.png" alt="">&nbsp; Settings</li>
+                <li><img src="contactPNG.png" alt="">&nbsp; Contact</li>
+                <li><img src="profilePNG.png" alt="">&nbsp; Profile</li>
+            </ul>
+        </div>
+        <div class="water-usage-dashboard">
+            <header class="dashboard-header">
+                <h1>Water Usage Monitoring</h1>
+                <p class="last-updated">Last updated: <span id="update-time">Just now</span></span></p>
+            </header>
+            <div class="dashboard-grid">
+                <section class="data-container current-usage-container">
+                    <h2>Account Overview</h2>
+                    <div class="data-panel">
+                        <div class="data-card">
+                            <h3>Units Consumed</h3>
+                            <div class="data-value" id="units-consumed">0</div>
+                            <div class="data-unit">
+                                <span id="consumption-trend" class="trend-neutral">→</span>Litres
+                            </div>
+                        </div>
+                        
+                        <div class="data-period">This Billing Cycle</div>
+                    </div>
+
+                    <div class="data-card">
+                        <h3>Account Balance</h3>
+                        <div class="data-value" id="account-balance">0.00</div>
+                        <div class="data-unit">
+                            <span id="balance-status" class="status-positive">Credit</span>
+                        </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="data-container flow-container">
+                    <h2>Water Flow</h2>
+                    <div class="flow-animation">
+                        <div class="pipe">
+                            <div class="water" id="water-flow"></div>
+                        </div>
+                        <div class="flow-rate">Flow Rate: <span id="flow-rate-value">0</span>L/min</div>
+                    </div>
+                </section>
+
+                <section class="data-container graph-container">
+                    <h2>Usage History</h2>
+                    <div class="chart-wrapper">
+                        <canvas id="usage-graph"></canvas>
+                    </div>
+                    <div class="time-options">
+                        <button class="time-btn active" data-period="15m">15m</button>
+                        <button class="time-btn" data-period="1h">1h</button>
+                        <button class="time-btn" data-period="6h">6h</button>
+                        <button class="time-btn" data-period="24h">24h</button>
+                    </div>
+                </section>
+
+                <section class="data-container alerts-container">
+                    <h2>Usage Alerts</h2>
+                    <div class="alerts-list" id="alerts-list">
+                        
+                    </div>
+                </section>
+
+                <footer class="dashboard-footer">
+                    <div class="refresh-controls">
+                        <button id="refresh-btn">
+                            <i class="refresh-icon"></i> Refresh Data
+                        </button>
+                        <span class="auto-refresh">
+                            <input type="checkbox" id="auto-refresh" checked>
+                            <label for="auto-refresh">Auto-refresh every 15s</label>
+                        </span>
+                    </div>
+                </footer>
+
+            </div>
+        </div>
+        <script src="home.js"></script>
+    </body>
+    
+</html>
