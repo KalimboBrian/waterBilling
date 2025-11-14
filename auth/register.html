@@ -1,54 +1,81 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Register</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Register - Maji Ya Umma</title>
+        <link rel="stylesheet" href="../shared/css/variables.css">
+        <link rel="stylesheet" href="../shared/css/global.css">
+        <link rel="stylesheet" href="auth.css">
     </head>
-    
+
     <body>
-        <h1>
-            <a href="index.html">Maji Ya Umma</a>
-        </h1>
-        <div class="register-box">
-            <h2>Register</h2>
-            <form>
-                <label>First Name</label>
-                <input type="text" placeholder="">
+        <div class="auth-wrapper">
+            <div class="auth-header">
+                <h1>Maji Ya Umma</h1>
+                <p>Water Billing & Management System</p>
+            </div>
 
-                <br>
+            <div class="auth-container">
+                <h2>Create Account</h2>
+                <p class="subtitle">Sign up to get started</p>
 
-                <label>Last Name</label>
-                <input type="text" placeholder="">
+                <div id="successMessage" class="success-message"></div>
 
-                <br>
+                <form id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" name="firstName" placeholder="John" required>
+                            <span class="error-message">First name is required</span>
+                        </div>
 
-                <label>Email</label>
-                <input type="email" placeholder="">
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+                            <span class="error-message">Last name is required</span>
+                        </div>
+                    </div>
 
-                <br>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                        <span class="error-message">Please enter a valid email</span>
+                    </div>
 
-                <label>Phone Number</label>
-                <input type="number" placeholder="">
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+254 712 345 678" required>
+                        <span class="error-message">Phone number is required</span>
+                    </div>
 
-                <br>
+                    <div class="form-group">
+                        <label for="idNumber">ID Number</label>
+                        <input type="text" id="idNumber" name="idNumber" placeholder="12345678" required>
+                        <span class="error-message">ID number is required</span>
+                    </div>
 
-                <label>ID Number</label>
-                <input type="number" placeholder="">
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Minimum 8 characters" required>
+                        <span class="error-message">Password must be at least 8 characters</span>
+                    </div>
 
-                <br>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required>
+                        <span class="error-message">Passwords do not match</span>
+                    </div>
 
-                <label>Password</label>
-                <input type="password" placeholder="">
+                    <button type="submit" class="btn-primary">Create Account</button>
 
-                <br>
-
-                <label>Confirm Password</label>
-                <input type="text" placeholder="">
-
-                <br>
-                
-                <input type="button" value="Submit">
-            </form>
+                    <div class="auth-link">
+                        <p>Already have an account? <a href="index.html">Sign in</a></p>
+                    </div>
+                </form>
+            </div>
         </div>
-        <p>Already have an account? <a href="index.html">Login here</a></p>
+
+        <script src="register.js"></script>
     </body>
 </html>
